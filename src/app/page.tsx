@@ -235,7 +235,7 @@ export default function LandingPage() {
       <ContactSplitForm
       useInvertedBackground={true}
       title="Разберём ваш объект"
-      description="Оставьте заявку, и мы свяжемся с вами для обсуждения деталей."
+      description="Оставьте заявку, и мы свяжемся с вами"
       inputs={[
         {
           name: "name",
@@ -255,7 +255,7 @@ export default function LandingPage() {
         placeholder: "Краткое описание задачи",
         rows: 4,
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/low-angle-shot-beautiful-white-interior-modern-architecture_181624-21886.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CWrXcmLNXVdye9AsoxxFdRB2Kk/uploaded-1776514094502-a1zo8h3d.png"
       buttonText="Разберём ваш объект"
     />
   </div>
