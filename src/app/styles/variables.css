@@ -11,14 +11,14 @@
   --background-accent: #ffffff; */
 
   --background: #000000;
-  --card: #1a2f1d;
+  --card: #0e190f;
   --foreground: #ffffff;
   --primary-cta: #ffffff;
   --primary-cta-text: #0a1a0c;
   --secondary-cta: #0d200f;
   --secondary-cta-text: #d4f6d8;
-  --accent: #1a3d1f;
-  --background-accent: #355e3b;
+  --accent: #132d17;
+  --background-accent: #223c26;
 
   /* text sizing - set by ThemeProvider */
   /* --text-2xs: clamp(0.465rem, 0.62vw, 0.62rem);
