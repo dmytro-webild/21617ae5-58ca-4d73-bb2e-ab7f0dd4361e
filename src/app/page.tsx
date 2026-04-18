@@ -41,7 +41,7 @@ export default function LandingPage() {
           id: "contact",
         },
       ]}
-      brandName="LOCO studio"
+      brandName="LOCO architect"
     />
   </div>
 
@@ -51,7 +51,7 @@ export default function LandingPage() {
         variant: "plain",
       }}
       title="Вы приходите с участком и бюджетом — мы уходим когда вручаем ключи"
-      description="LOCO Studio — комплексный подход к архитектуре в Ташкенте."
+      description="LOCO Architect— комплексный подход к архитектуре в Ташкенте."
       buttons={[
         {
           text: "Оставить контакт",
@@ -262,7 +262,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterBaseCard
-      logoText="LOCO STUDIO"
+      logoText="LOCO architect"
       columns={[
         {
           title: "Навигация",
